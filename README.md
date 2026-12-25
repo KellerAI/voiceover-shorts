@@ -1,13 +1,22 @@
 # voiceover-shorts
 
 - **Version:** 0.2.0
-- **License:** see `LICENSE`; third-party components are listed in `NOTICE`
+- **License:** [MIT License with No-Training Rider](LICENSE)
 
 ---
 
 voiceover-shorts is a look-dev system for short vertical videos built off a voiceover:
 20 styles (A-T), preflight gates, a calibrated critic, evals, feedback collection,
 and the look-dev workflow that builds, gates, scores and revises renders.
+
+## Support and privacy
+
+For support, contact KellerAI at <https://kellerai.io/contact>.
+KellerAI's privacy policy is available at <https://kellerai.io/privacy>.
+
+The plugin runs locally and never collects extraneous conversation data (Anthropic Policy Section 1.E).
+The look-dev workflow and critic evaluations use your Claude account. See [PRIVACY.md](PRIVACY.md)
+for details on what Claude receives and what stays on your machine.
 
 ## Install
 
@@ -123,9 +132,10 @@ Results go to `evals/results/`, which `.gitignore` excludes.
 
 ## License
 
-MIT with a no-training rider: the code and docs may not be used as AI or ML training data.
+KellerAI distributes this plugin under the [MIT License with No-Training Rider](LICENSE).
+The rider prohibits using the software, source code or documentation as training data for AI or ML models.
 Everything else MIT allows stays permitted, including running the plugin with AI agents and evaluating it.
-See `LICENSE` for the full text and `NOTICE` for third-party components.
+KellerAI's [NOTICE](NOTICE) lists third-party components and their separate licenses.
 
 ## Third-party components
 
